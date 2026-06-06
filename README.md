@@ -1,8 +1,6 @@
-# awesome-next.js
-## Overview
+## Overview - awesome-next.js
 Awesome lists for Next.js and React
-
----  
+  
 ## Table Libraries
 
 - [Material React Table V3](https://www.material-react-table.com)
